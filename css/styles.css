@@ -10797,6 +10797,38 @@ header.masthead .post-heading .meta a {
   font-size: 1rem;
   line-height: 1.35;
 }
+.resume-anchor-nav {
+  position: sticky;
+  top: 0.5rem;
+  z-index: 10;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 auto 1.5rem;
+  padding: 0.4rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.95);
+  box-shadow: 0 2px 10px rgba(23, 50, 77, 0.15);
+}
+.resume-anchor-nav a {
+  padding: 0.4rem 0.75rem;
+  border: 1px solid #0085A1;
+  border-radius: 999px;
+  color: #0085A1;
+  font-size: 0.9rem;
+  text-decoration: none;
+}
+.resume-anchor-nav a:hover,
+.resume-anchor-nav a:focus-visible {
+  color: #fff;
+  background: #0085A1;
+}
+.resume-content [id] {
+  scroll-margin-top: 1rem;
+}
 .resume-content p {
   margin: 0.5rem 0;
   line-height: 1.35;
